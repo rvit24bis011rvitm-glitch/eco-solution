@@ -56,6 +56,5 @@ No live public API is called by this prototype. OpenAQ now requires an API key, 
 
 ## 7. Prototype link
 
-Prototype / repository link: `https://github.com/<YOUR_USERNAME>/eco-solution` ← replace after pushing.
-
+Prototype / repository link: https://github.com/rvit24bis011rvitm-glitch/eco-solution
 Repo README location: `README.md` at the repository root (locally: `C:\Users\varun\eco-solution\README.md`).
